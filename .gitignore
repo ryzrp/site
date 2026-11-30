@@ -17,6 +17,8 @@ docs/
 
 # Worker da roleta: fica num repositório privado separado
 worker/
+# Servidor de votos (Cloudflare): código fica só no computador / repositório privado
+votos/
 roda-api/
 
 # ferramentas de teste locais (o site só precisa de build, serve e strip)
