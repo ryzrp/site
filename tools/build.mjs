@@ -33,9 +33,9 @@ function finish(name, html) {
 }
 fs.rmSync(out, { recursive: true, force: true }); fs.mkdirSync(out, { recursive: true });
 const BUNDLES = {
-  home: { css: ['20', '30', '40', '41', '50', '60', '70', '72'], js: ['30', '35', '36', '37', 'ev', 'lo'] },
+  home: { css: ['20', '30', '40', '41', '50', '60', '70', '72'], js: ['05', '30', '35', '36', '37', '38', 'ev', 'lo'] },
   regras: { css: ['80'], js: ['40'] },
-  streamers: { css: ['85'], js: ['50'] },
+  streamers: { css: ['85'], js: ['05', '50'] },
   '404': { css: ['90'], js: [] }
 };
 const HOME_SECS = ['cidade', 'eventos', 'como-entrar', 'vip', 'duvidas'];

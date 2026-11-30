@@ -1,0 +1,15 @@
+var STREAMERS = [
+  { nome: 'itsdebora_', plataforma: 'twitch', url: 'https://www.twitch.tv/itsdebora_', foto: 'assets/img/streamers/itsdebora.webp', aoVivo: 'auto', horario: '', cor: '' },
+  { nome: 'medusabolivar', plataforma: 'twitch', url: 'https://www.twitch.tv/medusabolivar', foto: 'assets/img/streamers/medusabolivar.webp', aoVivo: 'auto', horario: '', cor: '' },
+  { nome: 'picapaugamer', plataforma: 'twitch', url: 'https://www.twitch.tv/picapaugamer', foto: 'assets/img/streamers/picapaugamer.webp', aoVivo: 'auto', horario: '', cor: '' },
+  { nome: 'vtgzin_', plataforma: 'twitch', url: 'https://www.twitch.tv/vtgzin_', foto: 'assets/img/streamers/vtgzin.webp', aoVivo: 'auto', horario: '', cor: '' },
+  { nome: 'omelhordojogobr', plataforma: 'twitch', url: 'https://www.twitch.tv/omelhordojogobr', foto: 'assets/img/streamers/omelhordojogobr.webp', aoVivo: 'auto', horario: '', cor: '' },
+  { nome: 'leandrabatista', plataforma: 'twitch', url: 'https://www.twitch.tv/leandrabatista', foto: 'assets/img/streamers/leandrabatista.webp', aoVivo: 'auto', horario: '', cor: '' },
+  { nome: 'criptogirl', plataforma: 'twitch', url: 'https://www.twitch.tv/criptogirl', foto: 'assets/img/streamers/criptogirl.webp', aoVivo: 'auto', horario: '', cor: '' },
+  { nome: 'tattyrp', plataforma: 'twitch', url: 'https://www.twitch.tv/tattyrp', foto: 'assets/img/streamers/tattyrp.webp', aoVivo: 'auto', horario: '', cor: '' },
+  { nome: 'liinkone', plataforma: 'twitch', url: 'https://www.twitch.tv/liinkone', foto: 'assets/img/streamers/liinkone.webp', aoVivo: 'auto', horario: '', cor: '' },
+  { nome: 'pacharock', plataforma: 'twitch', url: 'https://www.twitch.tv/pacharock', foto: 'assets/img/streamers/pacharock.webp', aoVivo: 'auto', horario: '', cor: '' },
+  { nome: 'brendarabelini', plataforma: 'tiktok', url: 'https://www.tiktok.com/@brendarabelini', foto: 'assets/img/streamers/brendarabelini.webp', aoVivo: false, horario: '', cor: '' },
+  { nome: 'senhor_coruja_', plataforma: 'twitch', url: 'https://www.twitch.tv/senhor_coruja_', foto: 'assets/img/streamers/senhor-coruja.webp', aoVivo: 'auto', horario: '', cor: '' },
+  { nome: 'thebig_bob', plataforma: 'twitch', url: 'https://www.twitch.tv/thebig_bob', foto: 'assets/img/streamers/thebig-bob.webp', aoVivo: 'auto', horario: '', cor: '' },
+];
