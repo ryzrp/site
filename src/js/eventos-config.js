@@ -5,12 +5,11 @@
 // PRAZOS: escreva a data e a hora de Brasília assim: '2026-12-06 21:00'
 //         Vazio ('') = o card não mostra contagem regressiva.
 //
-// votosApi: o endereço do servidor de votos (Cloudflare). Enquanto estiver
-//           vazio, os pop-ups abrem normalmente, mas o botão de votar mostra
-//           "Votação abre em breve".
+// votosApi: o endereço do servidor de votos (Cloudflare, conta gruporyzrp).
+//           Não mude. Vazio ('') = o botão de votar mostra "Votação abre em breve".
 
 window.RYZ_EVENTOS = {
-  votosApi: '',
+  votosApi: 'https://ryz-votos.ryz-votos.workers.dev',
 
   // PRINT DA SEMANA (card "Print da Semana")
   // Coloque os arquivos dos prints em assets/img/prints/ e escreva só o nome

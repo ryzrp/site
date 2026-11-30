@@ -86,12 +86,22 @@
     var K = 'ryz_voto_';
     function myVote(id) { try { return localStorage.getItem(K + id) || ''; } catch (e) { return ''; } }
     function saveVote(id, v) { try { localStorage.setItem(K + id, v); } catch (e) {} }
+    function eleitor() {
+      var k = 'ryz_eleitor', v = '';
+      try { v = localStorage.getItem(k) || ''; } catch (e) {}
+      if (!/^[A-Za-z0-9-]{16,64}$/.test(v)) {
+        v = (window.crypto && crypto.randomUUID) ? crypto.randomUUID()
+          : Date.now().toString(36) + '-' + Math.random().toString(36).slice(2) + Math.random().toString(36).slice(2);
+        try { localStorage.setItem(k, v); } catch (e) {}
+      }
+      return v;
+    }
     function req(path, data) {
-      var opt = { method: data ? 'POST' : 'GET', credentials: 'omit', headers: { Accept: 'application/json' } };
-      if (data) { opt.headers['Content-Type'] = 'application/json'; opt.body = JSON.stringify(data); }
+      var opt = { method: data ? 'POST' : 'GET', credentials: 'omit', cache: 'no-store', headers: { Accept: 'application/json' } };
+      if (data) { opt.headers['Content-Type'] = 'application/json'; opt.headers['X-Eleitor'] = eleitor(); opt.body = JSON.stringify(data); }
       return fetch(api + path, opt).then(function (r) {
         return r.json().catch(function () { return {}; }).then(function (j) {
-          if (r.status === 409) { var e = new Error('dup'); e.kind = 'dup'; e.data = j; throw e; }
+          if (r.status === 409 || r.status === 429) { var e = new Error('dup'); e.kind = r.status === 409 ? 'dup' : 'limit'; e.data = j; throw e; }
           if (!r.ok) throw new Error('down');
           return j;
         });
@@ -99,9 +109,11 @@
     }
     function results(id) { return api ? req('/enquete/' + encodeURIComponent(id)) : Promise.reject(new Error('off')); }
     function vote(id, opcao) { return req('/enquete/' + encodeURIComponent(id) + '/voto', { opcao: opcao }); }
-    function pct(r, key) {
-      var t = r && r.total, n = r && r.votos && r.votos[key];
-      return t ? Math.round((n || 0) * 100 / t) : 0;
+    // Porcentagem só entre as opções que existem nesta votação.
+    function pct(r, key, keys) {
+      var v = (r && r.votos) || {}, t = 0;
+      keys.forEach(function (k) { t += +v[k] || 0; });
+      return t ? Math.round((+v[key] || 0) * 100 / t) : 0;
     }
 
     // ---------- modal ----------
@@ -166,6 +178,7 @@
         off: 'Votação abre em breve.',
         voted: 'Seu voto foi registrado.',
         dup: 'Você já votou nesta votação.',
+        limit: 'Muitos votos saindo da sua rede nesta votação. O seu não foi contado.',
         down: 'Não deu para registrar agora. Tente de novo em instantes.',
         closed: 'Votação encerrada.'
       }[kind];
@@ -181,7 +194,7 @@
       if (!prints.length) { empty('Os prints desta semana chegam em breve.', 'Manda o seu print no Discord para entrar na disputa.'); return; }
       var grid = el('ul', 'ev-prints'); grid.setAttribute('role', 'list');
       var status = el('div', 'ev-m__status');
-      var mine = myVote(pollPrint), res = null;
+      var mine = myVote(pollPrint), res = null, fail = '';
       var closed = isClosed(pDue);
 
       prints.forEach(function (p, i) {
@@ -216,19 +229,21 @@
           vb.firstChild.textContent = mine === id ? 'Seu voto' : 'Votar';
           var show = res && (mine || closed);
           li.classList.toggle('has-res', !!show);
-          if (show) { var v = pct(res, id); li.querySelector('.ev-print__bar i').style.width = v + '%'; li.querySelector('.ev-print__pct').textContent = v + '%'; }
+          if (show) { var v = pct(res, id, prints.map(function (x) { return x.id; })); li.querySelector('.ev-print__bar i').style.width = v + '%'; li.querySelector('.ev-print__pct').textContent = v + '%'; }
         });
         status.textContent = '';
-        var k = !api ? 'off' : closed ? 'closed' : mine ? 'voted' : '';
+        var k = !api ? 'off' : closed ? 'closed' : fail ? fail : mine ? 'voted' : '';
         if (k) status.appendChild(note(k));
       }
       function cast(id) {
         if (!api || mine || closed) return;
+        fail = '';
         grid.classList.add('is-busy');
         vote(pollPrint, id).then(function (r) { mine = id; saveVote(pollPrint, id); res = r; })
           .catch(function (e) {
-            if (e.kind === 'dup') { mine = mine || id; saveVote(pollPrint, mine); res = e.data || res; }
-            else { status.textContent = ''; status.appendChild(note('down')); }
+            res = (e && e.data) || res;
+            fail = e && e.kind === 'limit' ? 'limit' : e && e.kind === 'dup' ? 'dup' : 'down';
+            if (fail === 'dup') { mine = mine || id; saveVote(pollPrint, mine); }
           })
           .then(function () { grid.classList.remove('is-busy'); paint(); });
       }
@@ -301,7 +316,7 @@
       var status = el('div', 'ev-m__status');
       var go = el('button', 'g-btn g-btn--primary ev-poll__go'); go.type = 'button';
       go.appendChild(el('span', 'g-btn__label', 'Confirmar voto'));
-      var mineIdx = myVote(pollVoz), pick = '', res = null, closed = isClosed(vDue);
+      var mineIdx = myVote(pollVoz), pick = '', res = null, closed = isClosed(vDue), fail = '';
 
       opcoes.forEach(function (o, i) {
         var key = String(i);
@@ -327,21 +342,22 @@
           b.setAttribute('aria-checked', on ? 'true' : 'false');
           b.classList.toggle('is-on', on);
           b.disabled = !!mineIdx || closed;
-          if (show) { var v = pct(res, k); b.querySelector('.ev-poll__pct').textContent = v + '%'; b.querySelector('.ev-poll__fill').style.width = v + '%'; }
+          if (show) { var v = pct(res, k, opcoes.map(function (o, i) { return String(i); })); b.querySelector('.ev-poll__pct').textContent = v + '%'; b.querySelector('.ev-poll__fill').style.width = v + '%'; }
         });
         go.hidden = !!mineIdx || closed;
         go.disabled = !api || !pick;
         status.textContent = '';
-        var k = !api ? 'off' : closed ? 'closed' : mineIdx ? 'voted' : '';
+        var k = !api ? 'off' : closed ? 'closed' : fail ? fail : mineIdx ? 'voted' : '';
         if (k) status.appendChild(note(k));
       }
       go.addEventListener('click', function () {
         if (!api || !pick || mineIdx) return;
-        go.disabled = true;
+        go.disabled = true; fail = '';
         vote(pollVoz, pick).then(function (r) { mineIdx = pick; saveVote(pollVoz, pick); res = r; })
           .catch(function (e) {
-            if (e.kind === 'dup') { mineIdx = pick; saveVote(pollVoz, pick); res = e.data || res; }
-            else { status.textContent = ''; status.appendChild(note('down')); }
+            res = (e && e.data) || res;
+            fail = e && e.kind === 'limit' ? 'limit' : e && e.kind === 'dup' ? 'dup' : 'down';
+            if (fail === 'dup') { mineIdx = pick; saveVote(pollVoz, pick); }
           })
           .then(paint);
       });
