@@ -136,7 +136,7 @@ body[data-page="streamers"] .nav__stat--members { display: none; }
 }
 .streamers__tabs .g-tab::before {
   background: rgba(20, 18, 28, .82);
-  box-shadow: inset 0 0 0 1px rgba(243, 214, 255, .16);
+  box-shadow: inset 0 0 0 1px rgba(250, 218, 242, .16);
 }
 .streamers__tabs .g-tab .ico { color: currentColor; }
 .streamers__tabs .g-tab:hover { color: #fff; }
@@ -159,7 +159,7 @@ body[data-page="streamers"] .nav__stat--members { display: none; }
   letter-spacing: 0;
   line-height: 1;
   color: #fff;
-  background: rgba(243, 214, 255, .14);
+  background: rgba(250, 218, 242, .14);
   clip-path: polygon(4px 0, 100% 0, calc(100% - 4px) 100%, 0 100%);
 }
 .g-tab[aria-selected="true"] .streamers__count { color: #fff; background: var(--c-ink); }
@@ -223,7 +223,7 @@ body[data-page="streamers"] .nav__stat--members { display: none; }
 }
 .sc[data-tone="0"] { --bg1: #FFF6FF; --bg2: #D8C2FF; --glow: #fff; }
 .sc[data-tone="1"] { --bg1: #FFB4FF; --bg2: #E032E6; --glow: #FFE6FF; }
-.sc[data-tone="2"] { --bg1: #A99BFF; --bg2: #4B23FF; --glow: #E4DEFF; }
+.sc[data-tone="2"] { --bg1: #A99BFF; --bg2: #6A1FE0; --glow: #E4DEFF; }
 .sc[data-tone="3"] { --bg1: #E6C2FF; --bg2: #9D4BEA; --glow: #FBF0FF; }
 .sc[data-tone="4"] { --bg1: #FFE4FF; --bg2: #FF8CF4; --glow: #fff; }
 .sc[data-tone="5"] { --bg1: #C49BFF; --bg2: #6A1FE6; --glow: #F0E2FF; }
@@ -411,7 +411,7 @@ body[data-page="streamers"] .nav__stat--members { display: none; }
     linear-gradient(90deg, transparent 60%, rgba(10, 5, 18, .22) 100%);
 }
 
-.sc.is-sel { z-index: 2; filter: drop-shadow(3px 3px 0 #050408) drop-shadow(0 0 14px rgba(243, 214, 255, .4)) drop-shadow(16px 28px 22px rgba(0, 0, 0, .85)); }
+.sc.is-sel { z-index: 2; filter: drop-shadow(3px 3px 0 #050408) drop-shadow(0 0 14px rgba(250, 218, 242, .4)) drop-shadow(16px 28px 22px rgba(0, 0, 0, .85)); }
 .sc.is-sel .sc__card { transform: scale(1.06) skewX(var(--skew)); }
 .sc.is-sel .sc__plate { background: #fff; }
 .sc.is-sel .sc__bgd { --b: 2px; filter: none; }
@@ -442,7 +442,7 @@ a.sc__card:focus-visible { outline: none; }
 .sc--join { filter: none; }
 .sc--join .sc__card {
   background: rgba(14, 12, 20, .45);
-  outline: 2px dashed rgba(243, 214, 255, .4);
+  outline: 2px dashed rgba(250, 218, 242, .4);
   outline-offset: -2px;
 }
 .sc--join.is-sel { filter: drop-shadow(16px 24px 20px rgba(0, 0, 0, .7)); }
@@ -464,7 +464,7 @@ a.sc__card:focus-visible { outline: none; }
   width: 76px;
   height: 76px;
   margin-bottom: 6px;
-  border: 2px dashed rgba(243, 214, 255, .45);
+  border: 2px dashed rgba(250, 218, 242, .45);
   border-radius: 50%;
 }
 .sc__join-plus::before, .sc__join-plus::after {
@@ -485,7 +485,7 @@ a.sc__card:focus-visible { outline: none; }
   text-transform: uppercase;
   color: #fff;
 }
-.sc__en { font-size: var(--fs-sm); font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: rgba(243, 214, 255, .72); }
+.sc__en { font-size: var(--fs-sm); font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: rgba(250, 218, 242, .72); }
 .sc__go {
   position: absolute;
   left: 14px; right: 14px; bottom: 16px;
@@ -500,7 +500,7 @@ a.sc__card:focus-visible { outline: none; }
   letter-spacing: 0.05em;
   text-transform: uppercase;
   color: var(--c-lavender);
-  box-shadow: inset 0 0 0 1px rgba(243, 214, 255, .35);
+  box-shadow: inset 0 0 0 1px rgba(250, 218, 242, .35);
   transition: background var(--t-fast) var(--ease), color var(--t-fast) var(--ease);
 }
 .sc__go > * { transform: skewX(var(--unskew)); }
@@ -533,14 +533,14 @@ a.sc__card:focus-visible { outline: none; }
   font-weight: 600;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: rgba(243, 214, 255, .72);
+  color: rgba(250, 218, 242, .72);
   white-space: nowrap;
 }
 .streamers__status b { color: #fff; font-weight: 700; font-style: normal; }
 .streamers__status-live { display: inline-flex; align-items: center; gap: var(--sp-2); }
-.streamers__slash { color: rgba(243, 214, 255, .35); }
+.streamers__slash { color: rgba(250, 218, 242, .35); }
 .streamers__keys { display: flex; gap: var(--sp-6); }
-.streamers__keys .g-key { gap: var(--sp-2); font-size: var(--fs-lg); font-weight: 600; letter-spacing: 0.1em; color: rgba(243, 214, 255, .72); }
+.streamers__keys .g-key { gap: var(--sp-2); font-size: var(--fs-lg); font-weight: 600; letter-spacing: 0.1em; color: rgba(250, 218, 242, .72); }
 .streamers__keys .g-key kbd + kbd { margin-left: 2px; }
 
 @media (prefers-reduced-motion: reduce) {

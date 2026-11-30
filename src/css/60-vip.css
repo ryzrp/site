@@ -40,7 +40,7 @@
 .vip__glow {
   background:
     radial-gradient(14% 18% at 52% 54%, color-mix(in srgb, var(--c-lavender) 62%, transparent), transparent 70%),
-    radial-gradient(30% 34% at 52% 54%, color-mix(in srgb, #8f7bff 50%, transparent), transparent 72%),
+    radial-gradient(30% 34% at 52% 54%, color-mix(in srgb, #c87bf0 50%, transparent), transparent 72%),
     radial-gradient(50% 52% at 52% 52%, color-mix(in srgb, var(--c-blue) 62%, transparent), transparent 74%),
     radial-gradient(72% 62% at 52% 48%, color-mix(in srgb, var(--c-blue) 26%, transparent), transparent 80%);
 }
@@ -48,7 +48,7 @@
   inset: -20% -10% 18% 14% !important;
   background:
     linear-gradient(112deg, transparent 30%, color-mix(in srgb, var(--c-lavender) 22%, transparent) 33%, transparent 37%,
-      transparent 44%, color-mix(in srgb, #8f7bff 20%, transparent) 46%, transparent 49%,
+      transparent 44%, color-mix(in srgb, #c87bf0 20%, transparent) 46%, transparent 49%,
       transparent 56%, color-mix(in srgb, var(--c-blue) 30%, transparent) 60%, transparent 66%,
       transparent 72%, color-mix(in srgb, var(--c-lavender) 14%, transparent) 74%, transparent 77%);
   mask-image: radial-gradient(60% 70% at 56% 46%, #000 20%, transparent 78%);
@@ -66,14 +66,14 @@
   background:
     radial-gradient(46% 14% at 52% 70%, color-mix(in srgb, var(--c-lavender) 26%, transparent), transparent 75%),
     radial-gradient(70% 16% at 36% 74%, color-mix(in srgb, var(--c-blue) 30%, transparent), transparent 75%),
-    radial-gradient(60% 14% at 84% 72%, color-mix(in srgb, #8f7bff 22%, transparent), transparent 75%),
+    radial-gradient(60% 14% at 84% 72%, color-mix(in srgb, #c87bf0 22%, transparent), transparent 75%),
     linear-gradient(180deg, transparent 56%, color-mix(in srgb, #7d86d8 14%, transparent) 68%, transparent 84%);
 }
 .vip__fog--drift {
   inset: 52% -20% 6% -20% !important;
   background:
     radial-gradient(30% 40% at 20% 50%, color-mix(in srgb, var(--c-lavender) 12%, transparent), transparent 70%),
-    radial-gradient(26% 36% at 62% 60%, color-mix(in srgb, #8f7bff 16%, transparent), transparent 70%),
+    radial-gradient(26% 36% at 62% 60%, color-mix(in srgb, #c87bf0 16%, transparent), transparent 70%),
     radial-gradient(34% 44% at 92% 44%, color-mix(in srgb, var(--c-blue) 18%, transparent), transparent 70%);
   filter: blur(6px);
   animation: vip-fog 38s ease-in-out infinite alternate;
@@ -83,16 +83,16 @@
   filter: blur(1.5px);
   background:
     radial-gradient(circle at 30% 61%, var(--c-lavender) 0 2px, transparent 7px),
-    radial-gradient(circle at 35% 59%, #8f7bff 0 3px, transparent 9px),
+    radial-gradient(circle at 35% 59%, #c87bf0 0 3px, transparent 9px),
     radial-gradient(circle at 41% 62%, var(--c-lavender) 0 2px, transparent 7px),
     radial-gradient(circle at 47% 58%, var(--c-blue) 0 3px, transparent 9px),
     radial-gradient(circle at 53% 60%, #fff 0 2px, transparent 6px),
     radial-gradient(circle at 66% 59%, var(--c-blue) 0 4px, transparent 12px),
     radial-gradient(circle at 71% 61%, var(--c-lavender) 0 2px, transparent 8px),
-    radial-gradient(circle at 76% 58%, #8f7bff 0 2px, transparent 7px),
+    radial-gradient(circle at 76% 58%, #c87bf0 0 2px, transparent 7px),
     radial-gradient(circle at 82% 62%, var(--c-blue) 0 3px, transparent 10px),
     radial-gradient(circle at 88% 59%, var(--c-lavender) 0 3px, transparent 9px),
-    radial-gradient(circle at 94% 61%, #8f7bff 0 2px, transparent 8px),
+    radial-gradient(circle at 94% 61%, #c87bf0 0 2px, transparent 8px),
     radial-gradient(circle at 24% 58%, var(--c-blue) 0 3px, transparent 10px);
   opacity: .8;
 }
@@ -100,18 +100,18 @@
   filter: blur(4px);
   background:
     radial-gradient(circle at 38% 44%, color-mix(in srgb, var(--c-lavender) 40%, transparent) 0 8px, transparent 18px),
-    radial-gradient(circle at 49% 36%, color-mix(in srgb, #8f7bff 45%, transparent) 0 6px, transparent 16px),
+    radial-gradient(circle at 49% 36%, color-mix(in srgb, #c87bf0 45%, transparent) 0 6px, transparent 16px),
     radial-gradient(circle at 70% 40%, color-mix(in srgb, var(--c-blue) 55%, transparent) 0 10px, transparent 22px),
     radial-gradient(circle at 78% 30%, color-mix(in srgb, var(--c-lavender) 40%, transparent) 0 6px, transparent 14px),
     radial-gradient(circle at 63% 26%, color-mix(in srgb, var(--c-blue) 55%, transparent) 0 9px, transparent 20px),
-    radial-gradient(circle at 90% 48%, color-mix(in srgb, #8f7bff 40%, transparent) 0 8px, transparent 18px);
+    radial-gradient(circle at 90% 48%, color-mix(in srgb, #c87bf0 40%, transparent) 0 8px, transparent 18px);
   opacity: .75;
 }
 .vip__bokeh--big {
   filter: blur(14px);
   background:
     radial-gradient(circle at 44% 14%, color-mix(in srgb, var(--c-blue) 34%, transparent) 0 30px, transparent 60px),
-    radial-gradient(circle at 74% 10%, color-mix(in srgb, #8f7bff 26%, transparent) 0 40px, transparent 80px),
+    radial-gradient(circle at 74% 10%, color-mix(in srgb, #c87bf0 26%, transparent) 0 40px, transparent 80px),
     radial-gradient(circle at 96% 70%, color-mix(in srgb, var(--c-lavender) 18%, transparent) 0 44px, transparent 90px),
     radial-gradient(circle at 48% 96%, color-mix(in srgb, var(--c-blue) 34%, transparent) 0 60px, transparent 120px);
   opacity: .9;
@@ -121,14 +121,14 @@
   top: 64% !important; bottom: auto !important; height: 120px; margin-top: -60px;
   background:
     linear-gradient(180deg, transparent 49.4%, color-mix(in srgb, var(--c-lavender) 55%, transparent) 50%, transparent 50.8%),
-    radial-gradient(40% 50% at 52% 50%, color-mix(in srgb, #8f7bff 40%, transparent), transparent 72%);
+    radial-gradient(40% 50% at 52% 50%, color-mix(in srgb, #c87bf0 40%, transparent), transparent 72%);
   filter: blur(1px);
   mask-image: linear-gradient(90deg, transparent 4%, #000 30%, #000 86%, transparent 100%);
 }
 .vip__floor {
   top: 64% !important;
   background:
-    radial-gradient(38% 40% at 52% 10%, color-mix(in srgb, #8f7bff 34%, transparent), transparent 75%),
+    radial-gradient(38% 40% at 52% 10%, color-mix(in srgb, #c87bf0 34%, transparent), transparent 75%),
     radial-gradient(70% 60% at 50% 0%, color-mix(in srgb, var(--c-blue) 34%, transparent), transparent 80%),
     linear-gradient(180deg, #110f30 0%, #0a0920 60%, #05040e 100%);
 }
@@ -138,12 +138,12 @@
     linear-gradient(90deg,
       transparent 22%, color-mix(in srgb, var(--c-blue) 55%, transparent) 23.5%, transparent 25%,
       transparent 29%, color-mix(in srgb, var(--c-lavender) 45%, transparent) 30%, transparent 31%,
-      transparent 34.5%, color-mix(in srgb, #8f7bff 50%, transparent) 35.5%, transparent 36.5%,
+      transparent 34.5%, color-mix(in srgb, #c87bf0 50%, transparent) 35.5%, transparent 36.5%,
       transparent 46%, color-mix(in srgb, var(--c-blue) 50%, transparent) 47%, transparent 48%,
       transparent 52%, color-mix(in srgb, var(--c-lavender) 40%, transparent) 53%, transparent 54%,
       transparent 65%, color-mix(in srgb, var(--c-blue) 55%, transparent) 66.5%, transparent 68%,
       transparent 70.5%, color-mix(in srgb, var(--c-lavender) 45%, transparent) 71.2%, transparent 72%,
-      transparent 81%, color-mix(in srgb, #8f7bff 50%, transparent) 82.2%, transparent 83.4%,
+      transparent 81%, color-mix(in srgb, #c87bf0 50%, transparent) 82.2%, transparent 83.4%,
       transparent 87.5%, color-mix(in srgb, var(--c-blue) 45%, transparent) 88.5%, transparent 89.5%,
       transparent 93.5%, color-mix(in srgb, var(--c-lavender) 35%, transparent) 94.2%, transparent 95%);
   filter: blur(5px);
@@ -152,7 +152,7 @@
 .vip__dust--far {
   background-image:
     radial-gradient(circle, color-mix(in srgb, var(--c-lavender) 70%, transparent) 0 1px, transparent 1.5px),
-    radial-gradient(circle, color-mix(in srgb, #8f7bff 70%, transparent) 0 1px, transparent 1.6px);
+    radial-gradient(circle, color-mix(in srgb, #c87bf0 70%, transparent) 0 1px, transparent 1.6px);
   background-size: 140px 120px, 210px 170px;
   background-position: 20px 30px, 90px 70px;
   opacity: .55;
@@ -546,7 +546,7 @@
   transform: translateX(-50%);
   border-radius: 50%;
   background:
-    radial-gradient(50% 50% at 50% 50%, color-mix(in srgb, var(--c-lavender) 34%, transparent), color-mix(in srgb, #8f7bff 26%, transparent) 40%, transparent 72%);
+    radial-gradient(50% 50% at 50% 50%, color-mix(in srgb, var(--c-lavender) 34%, transparent), color-mix(in srgb, #c87bf0 26%, transparent) 40%, transparent 72%);
   filter: blur(6px);
 }
 .vip__contact { display: none; }

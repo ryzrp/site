@@ -1,12 +1,12 @@
 :root {
-  --c-purple:   #BE6BFF;
-  --c-violet:   #7A2CFF;
-  --c-deep:     #3A0A66;
+  --c-purple:   #D86BF2;
+  --c-violet:   #9E26E6;
+  --c-deep:     #45085F;
   --c-ink:      #120022;
-  --c-pink:     #FF9DFF;
-  --c-magenta:  #FF4DFF;
-  --c-lavender: #F3D6FF;
-  --c-blue:     #4B23FF;
+  --c-pink:     #FF9AE4;
+  --c-magenta:  #F530C5;
+  --c-lavender: #FADAF2;
+  --c-blue:     #6A1FE0;
   --c-black:    #000;
 
   --c-bg:        #0b0014;
