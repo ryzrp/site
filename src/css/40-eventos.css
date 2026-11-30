@@ -27,7 +27,7 @@
   content: "";
   position: absolute;
   inset: 0;
-  background: image-set(url("assets/img/ryz-hero-1024.webp") type("image/webp"), url("assets/img/ryz-hero-1024.jpg") type("image/jpeg")) 50% 100% / cover no-repeat;
+  background: image-set(url("assets/img/ryz-cidade-1024.webp") type("image/webp"), url("assets/img/ryz-cidade-1024.jpg") type("image/jpeg")) 50% 100% / cover no-repeat;
   opacity: .16;
   filter: blur(20px) saturate(1.2);
   -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 35%, #000 70%, transparent);
@@ -128,7 +128,7 @@
   --gap: 3px;
   --fl: 1.5px;
   --leakh: 58px;
-  --img: image-set(url("assets/img/ryz-hero-1024.webp") type("image/webp"), url("assets/img/ryz-hero-1024.jpg") type("image/jpeg"));
+  --img: image-set(url("assets/img/ryz-cidade-1024.webp") type("image/webp"), url("assets/img/ryz-cidade-1024.jpg") type("image/jpeg"));
   display: flex;
   flex-direction: column;
   height: 100%;
@@ -308,7 +308,7 @@
   mix-blend-mode: luminosity;
   opacity: 0.75;
 }
-.evento--arquivo .evento__fig--oculos { --leakh: 46px; width: 50%; right: calc(var(--lean) + 9%); }
+.evento--arquivo .evento__fig--img { right: calc(var(--lean) + 15%); }
 .ev-top.ev-top--stack { flex-direction: column; align-items: flex-start; gap: var(--sp-2); }
 .evento--arquivo .evento__tab {
   position: relative;
@@ -343,42 +343,10 @@
     drop-shadow(0 0 16px color-mix(in srgb, var(--sig) 70%, transparent))
     drop-shadow(6px 2px 0 color-mix(in srgb, var(--c-black) 50%, transparent));
 }
-.ev-sil path, .ev-sil circle { stroke: color-mix(in srgb, var(--sig) 35%, var(--c-ink)); stroke-width: 1.5; stroke-linejoin: round; }
-.ev-sil--back { opacity: .65; filter: blur(1.5px); }
-.ev-sil .ev-arm { fill: none; stroke: var(--sig-lo); stroke-width: 26; stroke-linecap: round; }
-.ev-sil .ev-arm--thin { stroke-width: 20; }
-.ev-detail { fill: none; stroke: color-mix(in srgb, var(--sig-hi) 40%, transparent); stroke-width: 2; stroke-linecap: round; }
-.ev-coat { fill: var(--sig-lo); stroke: color-mix(in srgb, var(--sig-hi) 55%, transparent); stroke-width: 2; stroke-linejoin: round; }
-.ev-rim {
-  fill: none;
-  stroke: var(--sig-hi);
-  stroke-width: 6.5;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-  filter: drop-shadow(0 0 4px var(--sig-hi)) drop-shadow(0 0 14px var(--sig));
-}
-.ev-rim--hot { stroke: var(--c-lavender); stroke-width: 2.6; filter: none; }
-.ev-fg circle { fill: var(--sig-hi); }
-.ev-fg { opacity: .42; filter: blur(5px); }
-.ev-fg--back { opacity: .3; filter: blur(3px); }
-.evento--voz .ev-fg { opacity: .55; }
-.ev-phone { fill: var(--c-ink); stroke: var(--sig-hi); stroke-width: 3.5; filter: drop-shadow(0 0 6px var(--sig)); }
-.ev-phone__scr { fill: var(--sig); }
-.ev-phone__vf { fill: none; stroke: var(--c-lavender); stroke-width: 3; }
-.ev-phone__dot { fill: var(--c-magenta); }
-.ev-hand { stroke: var(--sig-hi); stroke-width: 2; }
-.ev-hatband { fill: var(--c-lavender); }
 .ev-folder { fill: var(--c-lavender); stroke: var(--c-ink); stroke-width: 3; }
 .ev-folder__sheet { fill: var(--c-pink); stroke: var(--c-ink); stroke-width: 2; }
 .ev-folder__txt { font: italic 900 34px/1 var(--font, inherit); fill: var(--c-ink); }
 .ev-folder__cap { font: italic 800 16px/1 var(--font, inherit); fill: var(--c-violet); letter-spacing: .1em; }
-.ev-mega { fill: var(--c-lavender); stroke: var(--c-ink); stroke-width: 4; stroke-linejoin: round; }
-.ev-mega__bell { fill: var(--c-magenta); stroke: var(--c-ink); stroke-width: 4; }
-.ev-mega__wave { fill: none; stroke: var(--c-lavender); stroke-width: 6; stroke-linecap: round; filter: drop-shadow(0 0 6px var(--c-magenta)); }
-.ev-hp { fill: none; stroke: var(--c-ink); stroke-width: 14; stroke-linecap: round; }
-.ev-hp__cup { fill: var(--c-ink); stroke: var(--c-magenta); stroke-width: 4; filter: drop-shadow(0 0 6px var(--c-magenta)); }
-.ev-mic { fill: none; stroke: var(--c-ink); stroke-width: 6; stroke-linecap: round; }
-.ev-mic__head { fill: var(--c-magenta); stroke: var(--c-ink); stroke-width: 3; }
 
 .evento > .ev-hud,
 .evento > .evento__foot { position: relative; z-index: 4; }
@@ -607,6 +575,7 @@
   }
   .evento__fig { width: 60%; right: calc(var(--lean) + 1%); }
   .evento--voz .evento__fig { width: 66%; }
+  .evento--arquivo .evento__fig--img { right: calc(var(--lean) - 2%); }
   .evento__leak { top: -50px; height: 130px; }
   .evento__tab { font-size: 1rem; min-height: 40px; padding-left: 1.5em; gap: var(--sp-2); clip-path: polygon(0 0, 100% 0, 100% 100%, 14px 100%); }
   .evento__day { display: none; }
