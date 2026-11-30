@@ -37,8 +37,22 @@
 }
 .hero__side--l { margin-right: calc(var(--hero-lean) * -1); }
 .hero__side--r { margin-left: calc(var(--hero-lean) * -1); }
-.hero__side picture { position: absolute; inset: 0; }
-.hero__side img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 18%; }
+.hero__side {
+  background: color-mix(in srgb, var(--c-ink) 20%, transparent) image-set(url("assets/img/ryz-cidade-1440.webp") type("image/webp"), url("assets/img/ryz-cidade-1440.jpg") type("image/jpeg")) var(--side-bg-x, 0) 60% / auto 100% no-repeat;
+  background-blend-mode: normal;
+}
+.hero__side--r { --side-bg-x: 100%; }
+.hero__side::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(60% 45% at var(--glow-x, 50%) 42%, color-mix(in srgb, var(--c-magenta) 22%, transparent), transparent 72%);
+}
+.hero__side picture { position: absolute; inset: 4% 0 0; }
+.hero__side img { width: 100%; height: 100%; object-fit: cover; object-position: var(--fig-x, 50%) 0; }
+.hero__side--l { --fig-x: 78%; --glow-x: 62%; }
+.hero__side--r { --fig-x: 30%; --glow-x: 40%; }
 .hero__side::after {
   content: "";
   position: absolute;
