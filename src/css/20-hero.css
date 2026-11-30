@@ -62,7 +62,7 @@
   height: 60px;
   background: var(--c-ink);
 }
-.hero__art picture {
+.hero__art > picture:not(.hero__logo) {
   position: absolute;
   top: 0;
   left: 20px;
@@ -70,14 +70,14 @@
   bottom: 60px;
   clip-path: polygon(calc(var(--hero-lean) - 6px) 0, 100% 0, calc(100% - var(--hero-lean) + 6px) 100%, 0 100%);
 }
-.hero__art picture::after {
+.hero__art > picture:not(.hero__logo)::after {
   content: "";
   position: absolute;
   inset: 0;
   background: linear-gradient(180deg, transparent 62%, color-mix(in srgb, var(--c-ink) 55%, transparent));
 }
-.hero__art picture { container-type: size; background: var(--c-ink); }
-.hero__art img {
+.hero__art > picture:not(.hero__logo) { container-type: size; background: var(--c-ink); }
+.hero__art > picture:not(.hero__logo) img {
   position: absolute;
   top: 0;
   left: 50%;
@@ -88,6 +88,28 @@
   -webkit-mask-image: linear-gradient(180deg, #000 78%, transparent);
   mask-image: linear-gradient(180deg, #000 78%, transparent);
 }
+
+.hero__glow {
+  position: absolute;
+  inset: 0 20px 60px;
+  pointer-events: none;
+  background:
+    radial-gradient(34% 42% at 50% 34%, color-mix(in srgb, var(--c-magenta) 30%, transparent), transparent 70%),
+    radial-gradient(60% 50% at 50% 30%, color-mix(in srgb, var(--c-violet) 18%, transparent), transparent 75%);
+  mix-blend-mode: screen;
+}
+.hero__logo {
+  position: absolute;
+  z-index: 1;
+  left: 50%;
+  top: clamp(14px, 3.2%, 36px);
+  translate: -50% 0;
+  height: calc(100% - 392px);
+  max-height: 480px;
+  aspect-ratio: 480 / 557;
+  filter: drop-shadow(0 10px 28px color-mix(in srgb, var(--c-ink) 70%, transparent)) drop-shadow(0 0 36px color-mix(in srgb, var(--c-magenta) 28%, transparent));
+}
+.hero__logo img { display: block; width: 100%; height: 100%; object-fit: contain; }
 
 .hero__copy {
   position: relative;
@@ -192,7 +214,9 @@
   .hero__side { display: none; }
   .hero__art { position: relative; margin: 0; clip-path: polygon(0 0, 100% 0, 100% calc(100% - 28px), 0 100%); aspect-ratio: 4 / 3.4; }
   .hero__art::before { display: none; }
-  .hero__art picture { inset: 0; clip-path: none; }
+  .hero__art > picture:not(.hero__logo) { inset: 0; clip-path: none; }
+  .hero__glow { inset: 0; }
+  .hero__logo { top: 6%; height: 62%; max-height: none; }
   .hero__copy { margin-top: -64px; padding-bottom: var(--sp-8); }
   .hero__title { font-size: clamp(2.6rem, 12.5vw, 4rem); }
   .hero__cta { align-items: center; width: 100%; }
