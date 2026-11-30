@@ -126,8 +126,12 @@
     var fig = el('span', 'sc__fig');
     if (s.foto) {
       var img = el('img');
-      img.src = s.foto; img.alt = ''; img.width = 300; img.height = 400;
       img.loading = 'lazy'; img.decoding = 'async';
+      img.src = s.foto; img.alt = ''; img.width = 300; img.height = 400;
+      if (/^assets\/img\/streamers\/[a-z0-9_-]+\.webp$/i.test(s.foto)) {
+        img.srcset = s.foto.replace(/\.webp$/, '-320.webp') + ' 320w, ' + s.foto.replace(/\.webp$/, '-480.webp') + ' 480w, ' + s.foto + ' 640w';
+        img.sizes = '(max-width: 760px) 46vw, 220px';
+      }
       fig.appendChild(img);
       fig.classList.add('sc__fig--foto');
       wrap.classList.add('sc__figwrap--foto');

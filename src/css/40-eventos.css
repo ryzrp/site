@@ -303,7 +303,7 @@
 }
 .evento--arquivo .ev-scene {
   inset: 0;
-  background: image-set(url("assets/img/eventos/arquivo-fundo-1280.webp") type("image/webp"), url("assets/img/eventos/arquivo-fundo-1280.jpg") type("image/jpeg")) 34% 55% / cover no-repeat;
+  background: image-set(url("assets/img/eventos/arquivo-fundo-1280.webp") type("image/webp"), url("assets/img/eventos/arquivo-fundo-1280.jpg") type("image/jpeg")) 20% 100% / 175% auto no-repeat;
   filter: brightness(0.95) contrast(1.25);
   mix-blend-mode: luminosity;
   opacity: 0.75;
@@ -576,6 +576,7 @@
   .evento__fig { width: 60%; right: calc(var(--lean) + 1%); }
   .evento--voz .evento__fig { width: 66%; }
   .evento--arquivo .evento__fig--img { right: calc(var(--lean) - 2%); }
+  .evento--arquivo .ev-scene { background-size: 300% auto; }
   .evento__leak { top: -50px; height: 130px; }
   .evento__tab { font-size: 1rem; min-height: 40px; padding-left: 1.5em; gap: var(--sp-2); clip-path: polygon(0 0, 100% 0, 100% 100%, 14px 100%); }
   .evento__day { display: none; }
