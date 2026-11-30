@@ -41,7 +41,10 @@
   background: color-mix(in srgb, var(--c-ink) 20%, transparent) image-set(url("assets/img/ryz-cidade-1440.webp") type("image/webp"), url("assets/img/ryz-cidade-1440.jpg") type("image/jpeg")) var(--side-bg-x, 0) 60% / auto 100% no-repeat;
   background-blend-mode: normal;
 }
-.hero__side--r { --side-bg-x: 100%; }
+.hero__side--r {
+  --side-bg-x: 100%;
+  background-image: image-set(url("assets/img/ryz-cidade-1440-espelho.webp") type("image/webp"), url("assets/img/ryz-cidade-1440-espelho.jpg") type("image/jpeg"));
+}
 .hero__side::before {
   content: "";
   position: absolute;

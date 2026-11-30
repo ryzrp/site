@@ -139,41 +139,37 @@
   inset: -40%;
   border-radius: 50%;
   background:
-    radial-gradient(closest-side, rgba(255, 236, 255, 0.9) 0%, rgba(255, 220, 255, 0.8) 56%, rgba(230, 160, 255, 0.5) 66%, rgba(150, 90, 255, 0.22) 82%, transparent 100%);
+    radial-gradient(closest-side, color-mix(in srgb, var(--c-magenta) 42%, transparent) 0%, color-mix(in srgb, var(--c-magenta) 22%, transparent) 45%, color-mix(in srgb, var(--c-violet) 14%, transparent) 70%, transparent 100%);
   mix-blend-mode: screen;
   filter: blur(12px);
 }
 .duv__medal {
   position: absolute;
   inset: 0;
-  transform-style: preserve-3d;
-  transform: rotateY(-16deg) rotateX(4deg) rotateZ(-3deg);
-  animation: duv-float 9s ease-in-out infinite alternate;
+  display: grid;
+  place-items: center;
+  animation: duv-float 6s ease-in-out infinite alternate;
 }
-@keyframes duv-float { to { transform: rotateY(-11deg) rotateX(3deg) rotateZ(-2deg) translateY(-8px); } }
-.duv__medal-side {
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(90deg, #0d0a26, #2a2160 70%, #FF9DFF);
-  clip-path: polygon(28.8% 1.4%, 71.2% 1.4%, 98.5% 26.8%, 98.5% 65%, 71.2% 98.6%, 28.8% 98.6%, 1.5% 65%, 1.5% 26.8%);
-  transform: translateZ(-26px) translateX(6px);
-  filter: brightness(0.7);
+@keyframes duv-float {
+  from { transform: translateY(6px) rotate(-1.5deg); }
+  to   { transform: translateY(-10px) rotate(1deg); }
 }
-.duv__medal-svg {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  overflow: visible;
-  filter:
-    drop-shadow(10px 0 14px rgba(255, 77, 255, 0.35))
-    drop-shadow(0 30px 40px rgba(0, 0, 0, 0.6));
+.duv__r {
+  width: 82%;
+  height: auto;
+  pointer-events: auto;
+  cursor: default;
+  filter: drop-shadow(0 18px 26px rgba(8, 0, 20, 0.7)) drop-shadow(0 0 26px color-mix(in srgb, var(--c-magenta) 30%, transparent));
+  transition: transform 0.45s var(--ease), filter 0.45s var(--ease);
 }
-.duv__medal-logo { filter: drop-shadow(0 6px 0 rgba(6, 4, 20, 0.8)) drop-shadow(0 0 22px rgba(255, 77, 255, 0.35)); }
-.duv__medal-glass { fill: url(#duv-m-gloss); }
+.duv__r:hover {
+  transform: scale(1.08) translateY(-6px);
+  filter: drop-shadow(0 26px 30px rgba(8, 0, 20, 0.75)) drop-shadow(0 0 46px color-mix(in srgb, var(--c-magenta) 70%, transparent)) brightness(1.12);
+}
 
 .duv__wrap {
   flex: 1;
+  pointer-events: none;
   display: grid;
   grid-template-columns: minmax(0, 500px) minmax(0, 1fr) minmax(0, 540px);
   grid-template-rows: auto minmax(0, 1fr) auto;
@@ -595,11 +591,8 @@
 }
 
 
-.duv__medal > svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
-.duv__halo { opacity: 0.82; }
+.duv__halo { opacity: 0.9; }
 
-.duv__medal { transform: rotateY(-9deg) rotateX(3deg) rotateZ(-2deg); }
-@keyframes duv-float { to { transform: rotateY(-6deg) rotateX(2deg) rotateZ(-1deg) translateY(-8px); } }
 
 @media (max-width: 1600px) and (min-width: 901px) {
   .duv__hero { left: 44%; width: min(26vw, 380px); }
@@ -608,3 +601,5 @@
 .duv-p__body a { color: var(--c-pink); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
 .duv-p__body a:hover { color: #fff; }
 .duv-p__body a:focus-visible { outline: 2px solid var(--c-lavender); outline-offset: 2px; }
+.duv__wrap > * { pointer-events: auto; }
+@media (max-width: 900px) { .duv__r { pointer-events: none; } }
