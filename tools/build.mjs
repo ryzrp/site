@@ -33,7 +33,7 @@ function finish(name, html) {
 }
 fs.rmSync(out, { recursive: true, force: true }); fs.mkdirSync(out, { recursive: true });
 const BUNDLES = {
-  home: { css: ['20', '30', '40', '50', '60', '70', '72'], js: ['30', '35', '36', 'lo'] },
+  home: { css: ['20', '30', '40', '41', '50', '60', '70', '72'], js: ['30', '35', '36', '37', 'ev', 'lo'] },
   regras: { css: ['80'], js: ['40'] },
   streamers: { css: ['85'], js: ['50'] },
   '404': { css: ['90'], js: [] }

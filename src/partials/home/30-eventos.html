@@ -22,19 +22,18 @@
           <img class="evento__fig evento__fig--img" src="assets/img/eventos/frame-personagem.webp" width="392" height="720" alt="" loading="lazy" decoding="async">
           <div class="ev-top">
             <div class="ev-hud">
-              <span class="ev-hud__lbl">Prints enviados</span>
-              <span class="ev-hud__num"><b>38</b>/50</span>
-              <span class="ev-bar" style="--p:.76" role="img" aria-label="38 de 50 prints"><i></i></span>
+              <span class="ev-hud__lbl">Prints na disputa</span>
+              <span class="ev-hud__num"><b data-ev="print-n">0</b></span>
             </div>
-            <span class="evento__tab">
-              <span class="evento__day">Sex 21h</span>
-              <span class="g-chip-time evento__chip"><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg>2d 14h</span>
+            <span class="evento__tab" data-ev="print-tab" hidden>
+              <span class="evento__day" data-ev="print-day"></span>
+              <span class="g-chip-time evento__chip"><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg><span data-ev="print-left"></span></span>
             </span>
           </div>
           <div class="evento__foot">
-            <p class="evento__desc">O melhor print da semana ganha a vitrine. Manda o seu no Discord.</p>
-            <p class="evento__en" lang="en">Frame of the week</p>
-            <h3 id="ev-frame" class="evento__title">Frame da Cidade</h3>
+            <p class="evento__desc">Os melhores prints da semana disputam a vitrine. Clique, veja e vote no seu favorito.</p>
+            <p class="evento__en" lang="en">Shot of the week</p>
+            <h3 id="ev-frame" class="evento__title"><button class="evento__link evento__open" type="button" data-ev-open="print" aria-haspopup="dialog">Print da Semana</button></h3>
           </div>
         </article>
       </li>
@@ -52,25 +51,24 @@
             <g transform="translate(150 6) rotate(9 120 236)">
               <path class="ev-folder" d="M44 196h44l8 10h80v86H44z"/>
               <rect class="ev-folder__sheet" x="56" y="188" width="104" height="22"/>
-              <text class="ev-folder__txt" x="60" y="246">RYZ</text>
-              <text class="ev-folder__cap" x="60" y="270">CAP. 01</text>
+              <text class="ev-folder__txt" x="60" y="246" textLength="100" lengthAdjust="spacingAndGlyphs">MISSÃO</text>
+              <text class="ev-folder__cap" x="60" y="270" data-ev="missao-cap">SEMANA 01</text>
             </g>
           </svg>
           <div class="ev-top ev-top--stack">
             <span class="evento__tab">
-              <span class="g-tag g-tag--new evento__new">Novo</span>
-              <span class="g-chip-time evento__chip"><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg>5d 02h</span>
+              <span class="g-tag g-tag--new evento__new">Nova</span>
+              <span class="g-chip-time evento__chip" data-ev="missao-chip" hidden><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg><span data-ev="missao-left"></span></span>
             </span>
             <div class="ev-hud">
-              <span class="ev-hud__lbl">Temporada 01 · Capítulo</span>
-              <span class="ev-hud__num"><b>01</b>/12</span>
-              <span class="ev-bar" style="--p:.083" role="img" aria-label="Temporada 1, capítulo 1 de 12"><i></i></span>
+              <span class="ev-hud__lbl">Missão da semana</span>
+              <span class="ev-hud__num">Sem. <b data-ev="missao-sem">01</b></span>
             </div>
           </div>
           <div class="evento__foot">
-            <p class="evento__desc">Em que parte da história a cidade está: temporada, capítulo e o que vem por aí.</p>
-            <p class="evento__en" lang="en">RYZ files</p>
-            <h3 id="ev-arquivo" class="evento__title">Arquivo RYZ</h3>
+            <p class="evento__desc" data-ev="missao-desc">Uma missão nova toda semana. Clique para ver o que fazer e quanto vale.</p>
+            <p class="evento__en" lang="en">Weekly mission</p>
+            <h3 id="ev-arquivo" class="evento__title"><button class="evento__link evento__open" type="button" data-ev-open="missao" aria-haspopup="dialog">Missão Semanal</button></h3>
           </div>
         </article>
       </li>
@@ -84,18 +82,17 @@
           </div>
           <span class="evento__leak" aria-hidden="true"></span>
           <img class="evento__fig evento__fig--img" src="assets/img/eventos/voz-personagem.webp" width="517" height="720" alt="" loading="lazy" decoding="async">
-          <span class="evento__tab">
-            <span class="g-chip-time evento__chip"><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg>09h 40m</span>
+          <span class="evento__tab" data-ev="voz-tab" hidden>
+            <span class="g-chip-time evento__chip"><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg><span data-ev="voz-left"></span></span>
           </span>
           <div class="ev-hud">
-            <span class="ev-hud__lbl">Votos de hoje</span>
-            <span class="ev-hud__num"><b>128</b>/500</span>
-            <span class="ev-bar" style="--p:.256" role="img" aria-label="128 de 500 votos"><i></i></span>
+            <span class="ev-hud__lbl">Opções na votação</span>
+            <span class="ev-hud__num"><b data-ev="voz-n">0</b></span>
           </div>
           <div class="evento__foot">
-            <p class="evento__desc">A cidade vota, a cidade decide. Sua voz conta aqui.</p>
-            <p class="evento__en" lang="en">Street voice</p>
-            <h3 id="ev-voz" class="evento__title">Voz da Rua</h3>
+            <p class="evento__desc" data-ev="voz-desc">A cidade vota, a cidade decide. Sua voz conta aqui.</p>
+            <p class="evento__en" lang="en">Street vote</p>
+            <h3 id="ev-voz" class="evento__title"><button class="evento__link evento__open" type="button" data-ev-open="voz" aria-haspopup="dialog">Voz da Rua</button></h3>
           </div>
         </article>
       </li>
@@ -126,4 +123,10 @@
       </li>
     </ul>
   </div>
+  <dialog class="ev-modal" id="ev-modal" aria-labelledby="ev-modal-t">
+    <div class="ev-modal__box">
+      <button class="ev-modal__x" type="button" data-ev-close aria-label="Fechar"><svg class="ico" aria-hidden="true"><use href="#i-close"/></svg></button>
+      <div class="ev-modal__body" data-ev-body></div>
+    </div>
+  </dialog>
 </section>
