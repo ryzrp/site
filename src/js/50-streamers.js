@@ -131,6 +131,7 @@
       if (/^assets\/img\/streamers\/[a-z0-9_-]+\.webp$/i.test(s.foto)) {
         img.srcset = s.foto.replace(/\.webp$/, '-320.webp') + ' 320w, ' + s.foto.replace(/\.webp$/, '-480.webp') + ' 480w, ' + s.foto + ' 640w';
         img.sizes = '(max-width: 760px) 46vw, 220px';
+        img.onerror = function () { if (img.srcset) { img.onerror = null; img.removeAttribute('srcset'); img.removeAttribute('sizes'); img.src = s.foto; } };
       }
       fig.appendChild(img);
       fig.classList.add('sc__fig--foto');
