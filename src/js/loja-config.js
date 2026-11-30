@@ -1,24 +1,27 @@
-// LOJA DE DIAMANTES: links da Tebex e preços dos 6 pacotes.
+// LOJA DE DIAMANTES: ligação com a Tebex.
 //
-// Como preencher cada pacote:
-//   link:  o endereço do pacote na loja, entre aspas simples.
-//          Precisa começar com https://ryzrp.tebex.store/
-//          Qualquer outro endereço é ignorado e o botão continua "Em breve".
-//          Vazio ('') = o botão continua "Em breve", com cadeado.
-//   preco: o texto do preço, do jeito que deve aparecer no site. Ex.: 'R$ 9,90'
-//          Vazio ('') = continua "Preço em breve".
+// token: o "Public token" da loja (Tebex > Integrations > API Keys / Webstore Builder).
+//        Começa com alguns caracteres e um traço. Ex.: '15db9-127d...'
+//        NUNCA coloque aqui a "Private key".
 //
-// Exemplo:  punhado: { link: 'https://ryzrp.tebex.store/package/123', preco: 'R$ 9,90' },
+// pacotes: o ID de cada pacote na Tebex, entre aspas simples.
+//        Onde achar: painel da Tebex > Packages > abra o pacote; o número
+//        no fim do endereço da página (ex.: .../packages/6276316) é o ID.
+//        Vazio ('') = o botão continua "Em breve", com cadeado.
+//        O preço vem sozinho da Tebex.
+//
+// Exemplo:  '10 Diamantes':  '6276316',
 //
 // Cuidado para não apagar aspas, vírgulas ou chaves { }.
 
 window.RYZ_LOJA = {
+  token: '15db9-127d6c286f45a384d495ec06ca83e731b05f4a9d',
   pacotes: {
-    punhado: { link: '', preco: '' },
-    bolsa:   { link: '', preco: '' },
-    monte:   { link: '', preco: '' },
-    maleta:  { link: '', preco: '' },
-    bau:     { link: '', preco: '' },
-    tesouro: { link: '', preco: '' }
+    '10 Diamantes':  '7823010',
+    '25 Diamantes':  '',
+    '50 Diamantes':  '',
+    '100 Diamantes': '',
+    '200 Diamantes': '',
+    '500 Diamantes': ''
   }
 };
