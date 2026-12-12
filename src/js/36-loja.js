@@ -81,7 +81,7 @@
 
   var cta = vip.querySelector('.vip__cta');
   var wrap = vip.querySelector('.vip__btn-wrap');
-  var lock = wrap && wrap.querySelector('button.vip__btn');
+  var lock = wrap && wrap.querySelector('.vip__btn');
   if (!cta || !lock) return;
 
   var buy = document.createElement('button');

@@ -7,7 +7,7 @@
 // pacotes: o ID de cada pacote na Tebex, entre aspas simples.
 //        Onde achar: painel da Tebex > Packages > abra o pacote; o número
 //        no fim do endereço da página (ex.: .../packages/6276316) é o ID.
-//        Vazio ('') = o botão continua "Em breve", com cadeado.
+//        Vazio ('') = o botão "Adquirir" abre https://ryzrp.tebex.store/.
 //        O preço vem sozinho da Tebex.
 //
 // Exemplo:  '10 Diamantes':  '6276316',
