@@ -8,7 +8,7 @@
   var K_CACHE = 'ryz_loja_cache', K_BUY = 'ryz_loja_compra';
   var TTL = 5 * 60 * 1000, BUY_TTL = 60 * 60 * 1000;
   var SLOTS = [
-    ['10 Diamantes', 'bronze', '10'], ['25 Diamantes', 'prata', '25'], ['50 Diamantes', 'ouro', '50'],
+    ['15 Diamantes', 'bronze', '15'], ['25 Diamantes', 'prata', '25'], ['50 Diamantes', 'ouro', '50'],
     ['100 Diamantes', 'esmeralda', '100'], ['200 Diamantes', 'rubi', '200'], ['500 Diamantes', 'diamante', '500']
   ];
   var MSG = {

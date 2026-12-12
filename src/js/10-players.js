@@ -33,8 +33,8 @@
   function paint(n) {
     var els = document.querySelectorAll('[data-players]');
     for (var i = 0; i < els.length; i++) {
-      els[i].textContent = n === null ? 'Offline' : n + '/' + max;
-      els[i].setAttribute('data-state', n === null ? 'offline' : 'online');
+      els[i].textContent = n !== null ? n + '/' + max : cfg.servidorOnline ? 'Online' : 'Offline';
+      els[i].setAttribute('data-state', n === null && !cfg.servidorOnline ? 'offline' : 'online');
     }
   }
   function update() {
