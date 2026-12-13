@@ -19,9 +19,9 @@ window.RYZ_LOJA = {
   pacotes: {
     '15 Diamantes':  '',
     '25 Diamantes':  '',
-    '50 Diamantes':  '',
-    '100 Diamantes': '',
-    '200 Diamantes': '',
+    '35 Diamantes':  '',
+    '80 Diamantes': '',
+    '150 Diamantes': '',
     '500 Diamantes': ''
   }
 };
