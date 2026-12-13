@@ -5,5 +5,5 @@ window.RYZ = {
   maxPlayers: 100,
   video: '', 
   playersEndpoint: '', 
-  social: { instagram: '', tiktok: '', youtube: '', twitch: '' } 
+  social: { instagram: 'https://www.instagram.com/jogue.ryz/', tiktok: 'https://www.tiktok.com/@jogueryz', youtube: '', twitch: '' } 
 };

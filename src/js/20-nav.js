@@ -13,11 +13,8 @@
   document.querySelectorAll('[data-social]').forEach(function (a) {
     var url = cfg.social && cfg.social[a.getAttribute('data-social')];
     if (url) { a.href = url; a.target = '_blank'; a.rel = 'noopener'; a.removeAttribute('aria-disabled'); }
-    else {
-      a.setAttribute('aria-disabled', 'true');
-      a.setAttribute('title', 'Em breve');
-      a.addEventListener('click', function (e) { e.preventDefault(); });
-    }
+    var li = a.closest('li');
+    if (li) li.hidden = !url;
   });
 
   document.querySelectorAll('[data-video]').forEach(function (a) {
