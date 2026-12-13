@@ -404,6 +404,30 @@ body[data-page="streamers"] .nav__stat--members { display: none; }
 .sc__meta--live { color: var(--c-pink); }
 .sc__meta--live .ico { color: var(--c-magenta); }
 
+.sc__extra {
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  pointer-events: none;
+  transform: skewX(var(--skew));
+  transition: transform 180ms var(--ease);
+}
+.sc.is-sel .sc__extra { transform: scale(1.06) skewX(var(--skew)); }
+.sc__extra-a {
+  position: absolute;
+  right: 7px; bottom: 3px;
+  width: 36px; height: 34px;
+  display: grid;
+  place-items: center;
+  font-size: 1.1875rem;
+  color: #fff;
+  pointer-events: auto;
+}
+.sc__extra-a .ico { transform: skewX(var(--unskew)); }
+.sc__extra-a:hover { color: var(--c-pink); }
+.sc__extra-a:focus-visible { outline: 2px solid #fff; outline-offset: -2px; }
+.sc[data-plat2] .sc__meta { padding-right: 26px; }
+
 .sc__shine {
   z-index: 4;
   background:
@@ -545,7 +569,7 @@ a.sc__card:focus-visible { outline: none; }
 
 @media (prefers-reduced-motion: reduce) {
   .sc__pulse::after, .st-fog { animation: none; }
-  .sc__card, .sc__go { transition: none; }
+  .sc__card, .sc__extra, .sc__go { transition: none; }
 }
 
 @media (max-width: 1280px) {
@@ -583,6 +607,8 @@ a.sc__card:focus-visible { outline: none; }
   .sc__sel { inset: -7px; --l: 14px; }
   .sc__meta { letter-spacing: 0; gap: 4px; font-size: 0.8125rem; }
   .sc__meta .ico { font-size: 0.8125rem; }
+  .sc[data-plat2] .sc__meta { padding-right: 20px; gap: 3px; font-size: 0.71875rem; }
+  .sc__extra-a { right: 5px; }
   .sc__name { font-size: 1.0625rem; }
   .sc__plat-ico { font-size: 1.125rem; }
   .sc__live { height: 28px; top: 10px; padding: 0 12px 0 10px; }

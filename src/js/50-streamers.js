@@ -180,6 +180,17 @@
     if (tw) autos.push({ li: li, canal: tw[1].toLowerCase() });
 
     li.appendChild(card);
+    if (s.tiktok && plat !== 'tiktok') {
+      li.setAttribute('data-plat2', 'tiktok');
+      var ex = el('span', 'sc__extra');
+      var tk = el('a', 'sc__extra-a');
+      tk.href = s.tiktok; tk.target = '_blank'; tk.rel = 'noopener';
+      tk.title = who + ' · TikTok';
+      tk.setAttribute('aria-label', who + ' no TikTok (abre em nova aba)');
+      tk.appendChild(ico('tiktok'));
+      ex.appendChild(tk);
+      li.appendChild(ex);
+    }
     list.insertBefore(li, join);
   });
 
@@ -210,7 +221,7 @@
   function match(c, f) {
     if (f === 'todos') return true;
     if (f === 'live') return c.getAttribute('data-live') === 'true';
-    return c.getAttribute('data-plat') === f;
+    return c.getAttribute('data-plat') === f || c.getAttribute('data-plat2') === f;
   }
   document.querySelectorAll('[data-count]').forEach(function (n) {
     n.textContent = count(n.getAttribute('data-count'));

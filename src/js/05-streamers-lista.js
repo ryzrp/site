@@ -13,4 +13,5 @@ var STREAMERS = [
   { nome: 'senhor_coruja_', plataforma: 'twitch', url: 'https://www.twitch.tv/senhor_coruja_', foto: 'assets/img/streamers/senhor-coruja.webp', aoVivo: 'auto', horario: '', cor: '' },
   { nome: 'thebig_bob', plataforma: 'twitch', url: 'https://www.twitch.tv/thebig_bob', foto: 'assets/img/streamers/thebig-bob.webp', aoVivo: 'auto', horario: '', cor: '' },
   { nome: 'y0k1i1', plataforma: 'twitch', url: 'https://www.twitch.tv/y0k1i1', foto: 'assets/img/streamers/y0k1i1.webp', aoVivo: 'auto', horario: '', cor: '' },
+  { nome: 'missionariobiel', plataforma: 'twitch', url: 'https://www.twitch.tv/missionariobiel', tiktok: 'https://www.tiktok.com/@missionariobiel', foto: 'assets/img/streamers/missionariobiel.webp', aoVivo: 'auto', horario: '', cor: '' },
 ];
