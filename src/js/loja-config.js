@@ -10,18 +10,18 @@
 //        Vazio ('') = o botão "Adquirir" abre https://ryzrp.tebex.store/.
 //        O preço vem sozinho da Tebex.
 //
-// Exemplo:  '15 Diamantes':  '6276316',
+// Exemplo:  '50 Diamantes':  '6276316',
 //
 // Cuidado para não apagar aspas, vírgulas ou chaves { }.
 
 window.RYZ_LOJA = {
   token: '15db9-127d6c286f45a384d495ec06ca83e731b05f4a9d',
   pacotes: {
-    '15 Diamantes':  '',
-    '25 Diamantes':  '',
-    '35 Diamantes':  '',
-    '80 Diamantes': '',
-    '150 Diamantes': '',
-    '500 Diamantes': ''
+    '50 Diamantes':  '',
+    '100 Diamantes':  '',
+    '200 Diamantes':  '',
+    '350 Diamantes': '',
+    '500 Diamantes': '',
+    '700 Diamantes': ''
   }
 };

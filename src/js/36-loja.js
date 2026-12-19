@@ -8,8 +8,8 @@
   var K_CACHE = 'ryz_loja_cache', K_BUY = 'ryz_loja_compra';
   var TTL = 5 * 60 * 1000, BUY_TTL = 60 * 60 * 1000;
   var SLOTS = [
-    ['15 Diamantes', 'bronze', '15'], ['25 Diamantes', 'prata', '25'], ['35 Diamantes', 'ouro', '35'],
-    ['80 Diamantes', 'esmeralda', '80'], ['150 Diamantes', 'rubi', '150'], ['500 Diamantes', 'diamante', '500']
+    ['50 Diamantes', 'bronze', '50'], ['100 Diamantes', 'prata', '100'], ['200 Diamantes', 'ouro', '200'],
+    ['350 Diamantes', 'esmeralda', '350'], ['500 Diamantes', 'rubi', '500'], ['700 Diamantes', 'diamante', '700']
   ];
   var MSG = {
     ok: ['Compra concluída! Entre no servidor para receber seus diamantes.', 'Purchase complete! Join the server to receive your diamonds.'],
