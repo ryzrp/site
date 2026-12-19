@@ -17,11 +17,11 @@
 window.RYZ_LOJA = {
   token: '15db9-127d6c286f45a384d495ec06ca83e731b05f4a9d',
   pacotes: {
-    '50 Diamantes':  '',
-    '100 Diamantes':  '',
-    '200 Diamantes':  '',
-    '350 Diamantes': '',
-    '500 Diamantes': '',
-    '700 Diamantes': ''
+    '50 Diamantes':  '7831795',
+    '100 Diamantes':  '7831798',
+    '200 Diamantes':  '7831799',
+    '350 Diamantes': '7831802',
+    '500 Diamantes': '7831803',
+    '700 Diamantes': '7831806'
   }
 };
