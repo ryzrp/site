@@ -313,41 +313,6 @@ a.nav__slot:hover::after, a.nav__slot:focus-visible::after,
 .nav__util:hover, .nav__util:focus-visible { color: var(--nav-ink); }
 .nav__util::after { left: 8px; right: 8px; }
 
-.nav__player {
-  position: relative;
-  display: block;
-  flex: none;
-  align-self: center;
-  width: 40px;
-  height: calc(var(--nav-bar-h) - 4px);
-  margin: 0 12px 0 6px;
-  text-decoration: none;
-  background: #221f2d;
-  box-shadow: inset 0 0 0 1px rgba(236, 232, 244, .42);
-  transition: box-shadow var(--t-fast) var(--ease);
-}
-.nav__player-frame { position: absolute; inset: 1px; display: block; overflow: hidden; }
-.nav__player-frame svg { display: block; width: 100%; height: auto; }
-.nav__player:hover, .nav__player:focus-visible { box-shadow: inset 0 0 0 1px rgba(244, 242, 250, .85); }
-.nav__player-badge {
-  position: absolute;
-  left: 1px;
-  right: 1px;
-  bottom: 1px;
-  z-index: 1;
-  display: grid;
-  place-items: center;
-  height: 13px;
-  padding-top: 1px;
-  font-size: 0.625rem;
-  font-weight: 700;
-  line-height: 1;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--c-lavender);
-  background: #0f0d15;
-  box-shadow: 0 -1px 0 rgba(236, 232, 244, .3);
-}
 
 .nav__stat { position: relative; display: inline-flex; align-items: center; gap: 7px; }
 .nav__stat-ico { display: block; flex: none; width: 18px; height: 18px; color: var(--c-pink); }
@@ -482,7 +447,6 @@ body:not([data-page="home"]) .nav__sub { display: none; }
   .nav__hud { padding-left: var(--sp-2); gap: 6px; }
   .nav__slash, .nav__utils, .nav__slot--members { display: none; }
   .nav__slot { padding-inline: 8px; font-size: 0.875rem; }
-  .nav__player { margin-inline: 4px 2px; }
   .nav__hud::before { display: none; }
   .nav__hud { padding-left: var(--sp-2); }
   .nav__toggle { display: grid; }
@@ -603,7 +567,6 @@ body:not([data-page="home"]) .nav__sub { display: none; }
   .nav__sub > ul { padding-left: 0; }
   .nav__sub li { flex: 1 1 auto; }
   .nav__sublink { flex: 1; padding-inline: var(--sp-2); font-size: 0.8125rem; letter-spacing: 0.04em; }
-  .nav__player { display: none; }
 }
 
 @media (max-width: 420px) {
