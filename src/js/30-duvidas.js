@@ -11,6 +11,7 @@
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
 
   function select(i, focus, fromUser) {
+    var changed = i !== current;
     current = i;
     seen[i] = true;
     tabs.forEach(function (t, k) {
@@ -22,6 +23,7 @@
       if (panels[k]) panels[k].hidden = !on;
     });
     if (cur) cur.textContent = (i < 9 ? '0' : '') + (i + 1);
+    if (changed) box.dispatchEvent(new CustomEvent('faqchange'));
     if (focus) tabs[i].focus();
     if (fromUser && narrow.matches && panels[i]) {
       var r = panels[i].getBoundingClientRect();
@@ -68,4 +70,19 @@
       sec.style.setProperty('--py', ny.toFixed(3));
     });
   });
+})();
+
+(function () {
+  var sec = document.querySelector('.duv');
+  if (!sec || !('IntersectionObserver' in window) || !('ResizeObserver' in window) || !window.WebGL2RenderingContext) return;
+  if (navigator.connection && navigator.connection.saveData) return;
+  var io = new IntersectionObserver(function (entries) {
+    if (!entries.some(function (e) { return e.isIntersecting; })) return;
+    io.disconnect();
+    var s = document.createElement('script');
+    s.src = 'assets/3d/ryz-r.66f79d38.js';
+    s.async = true;
+    document.head.appendChild(s);
+  }, { rootMargin: '600px 0px' });
+  io.observe(sec);
 })();
